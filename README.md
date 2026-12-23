@@ -1,4 +1,4 @@
-# Hi, I'm Indrayana Dian Prasetya
+![Indrayana Dian Prasetya — AI and Software Engineer](./banner.svg)
 
 I'm an AI and software engineer with a UX background. Before I start coding, I like to listen to the people who will use the product and talk through what we learn with the team. Those conversations help us agree on which problem to solve and what to build.
 
